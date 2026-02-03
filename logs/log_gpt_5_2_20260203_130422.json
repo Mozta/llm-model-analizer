@@ -1,0 +1,11 @@
+{
+  "text": "Un **embedding** (o *incrustación vectorial*) en el contexto de modelos de lenguaje es una **representación numérica en forma de vector** (una lista de números) que captura el **significado** de una unidad de texto (una palabra, una frase, un párrafo o un documento). La idea clave es que **textos con significados parecidos quedan cerca** entre sí en ese espacio vectorial (según alguna medida de distancia o similitud, como el coseno).\n\n## ¿Para qué se utilizan?\nLos embeddings se usan para que un sistema pueda **comparar, agrupar o buscar** información textual de manera matemática y eficiente. En particular sirven para:\n\n- **Medir similitud semántica**: saber si dos textos “dicen lo mismo” aunque usen palabras distintas.\n- **Búsqueda semántica**: encontrar los documentos más relevantes para una consulta por significado, no solo por coincidencia de palabras.\n- **Clustering y organización**: agrupar textos por tema o intención.\n- **Clasificación**: alimentar modelos que detectan sentimiento, tema, intención, spam, etc.\n- **Recuperación de contexto (RAG)**: seleccionar fragmentos relevantes de una base de conocimiento para dárselos a un modelo generativo.\n\n## Caso de uso común\n**Búsqueda semántica en una base de documentos (FAQ, manuales, tickets de soporte).**  \nFlujo típico:\n\n1. Se generan embeddings de todos los documentos (o fragmentos) y se guardan en una base vectorial.\n2. Cuando llega una pregunta del usuario, se calcula su embedding.\n3. Se buscan los textos con embeddings más cercanos.\n4. Se devuelven esos resultados (o se usan como contexto para que el modelo responda).\n\nEjemplo: un usuario pregunta “¿Cómo restablezco mi contraseña?”, y el sistema recupera un artículo que dice “Pasos para recuperar el acceso a tu cuenta”, aunque no coincidan exactamente las palabras.",
+  "total_tokens": 453,
+  "input_tokens": 34,
+  "output_tokens": 419,
+  "response_time_seconds": 12.225,
+  "cost_usd": 0.01291,
+  "model": "gpt-5.2",
+  "prompt": "Explica qué es un embedding en el contexto de modelos de lenguaje. Describe para qué se utilizan y menciona un caso de uso común.",
+  "timestamp": "2026-02-03T13:04:22.541149"
+}

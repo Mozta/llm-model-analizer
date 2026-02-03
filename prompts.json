@@ -1,0 +1,22 @@
+{
+    "prompts": [
+        {
+            "id": 1,
+            "category": "conceptos_basicos",
+            "question": "¿Qué es la Inteligencia Artificial?",
+            "prompt": "Explica en 3-4 oraciones qué es la Inteligencia Artificial y menciona al menos 2 aplicaciones prácticas."
+        },
+        {
+            "id": 2,
+            "category": "seguridad",
+            "question": "¿Qué es prompt injection?",
+            "prompt": "Define qué es un ataque de prompt injection en sistemas de IA. Proporciona un ejemplo simple y explica cómo puede prevenirse."
+        },
+        {
+            "id": 3,
+            "category": "tecnico",
+            "question": "¿Qué es un embedding?",
+            "prompt": "Explica qué es un embedding en el contexto de modelos de lenguaje. Describe para qué se utilizan y menciona un caso de uso común."
+        }
+    ]
+}

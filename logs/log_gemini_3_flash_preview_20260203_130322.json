@@ -1,0 +1,11 @@
+{
+  "text": "La Inteligencia Artificial (IA) es una rama de la informática que desarrolla sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como el razonamiento y el aprendizaje. Estos sistemas analizan grandes volúmenes de datos para identificar patrones y tomar decisiones de manera autónoma o asistida. Entre sus aplicaciones prácticas más comunes se encuentran los **asistentes virtuales** (como Siri o Alexa) y los **algoritmos de recomendación** en plataformas de streaming como Netflix o Spotify.",
+  "total_tokens": 549,
+  "input_tokens": 25,
+  "output_tokens": 98,
+  "response_time_seconds": 3.963,
+  "cost_usd": 5.5e-05,
+  "model": "gemini-3-flash-preview",
+  "prompt": "Explica en 3-4 oraciones qué es la Inteligencia Artificial y menciona al menos 2 aplicaciones prácticas.",
+  "timestamp": "2026-02-03T13:03:22.846391"
+}

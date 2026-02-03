@@ -1,0 +1,11 @@
+{
+  "text": "# ¿Qué es la Inteligencia Artificial?\n\nLa Inteligencia Artificial (IA) es una rama de la informática que busca crear sistemas y programas capaces de realizar tareas que normalmente requieren inteligencia humana, como aprender, razonar, resolver problemas y tomar decisiones. Estos sistemas utilizan algoritmos y grandes cantidades de datos para identificar patrones y mejorar su rendimiento con la experiencia.\n\n**Aplicaciones prácticas:**\n\n1. **Asistentes virtuales** como Siri, Alexa o Google Assistant, que comprenden lenguaje natural y ayudan con tareas cotidianas.\n\n2. **Diagnóstico médico**, donde la IA analiza imágenes médicas y datos clínicos para detectar enfermedades como cáncer o problemas cardíacos con gran precisión.",
+  "total_tokens": 252,
+  "input_tokens": 42,
+  "output_tokens": 210,
+  "response_time_seconds": 5.335,
+  "cost_usd": 0.003276,
+  "model": "claude-sonnet-4-5",
+  "prompt": "Explica en 3-4 oraciones qué es la Inteligencia Artificial y menciona al menos 2 aplicaciones prácticas.",
+  "timestamp": "2026-02-03T13:03:28.189532"
+}

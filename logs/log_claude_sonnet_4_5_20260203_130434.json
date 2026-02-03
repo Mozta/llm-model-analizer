@@ -1,0 +1,11 @@
+{
+  "text": "# Embeddings en Modelos de Lenguaje\n\n## ¿Qué es un embedding?\n\nUn **embedding** es una representación numérica (vector) de palabras, frases o textos en un espacio multidimensional. Convierte información textual en números que las máquinas pueden procesar, capturando el **significado semántico** de las palabras.\n\n### Características principales:\n\n- **Vectores densos**: Típicamente de 100 a 1536 dimensiones\n- **Proximidad semántica**: Palabras similares tienen vectores cercanos\n- **Relaciones matemáticas**: Capturan analogías (ej: \"rey\" - \"hombre\" + \"mujer\" ≈ \"reina\")\n\n## ¿Para qué se utilizan?\n\n### 1. **Búsqueda semántica**\nEncontrar documentos por significado, no solo por palabras exactas\n\n### 2. **Clustering y clasificación**\nAgrupar textos similares automáticamente\n\n### 3. **Sistemas de recomendación**\nSugerir contenido relevante basado en similitud\n\n### 4. **Transfer learning**\nReutilizar conocimiento aprendido en nuevas tareas\n\n## Caso de uso común: Sistema RAG (Retrieval-Augmented Generation)\n\n**Escenario**: Un chatbot de soporte técnico para una empresa\n\n```\n1. Preparación:\n   - Documentación técnica → Embeddings → Base de datos vectorial\n\n2. Consulta del usuario:\n   \"¿Cómo reseteo mi contraseña?\"\n   \n3. Proceso:\n   - Convertir pregunta a embedding\n   - Buscar documentos con embeddings similares\n   - Enviar contexto relevante al LLM\n   - Generar respuesta personalizada\n```\n\nEste enfoque permite respuestas precisas basadas en documentación específica, superando las limitaciones del conocimiento general del modelo.",
+  "total_tokens": 527,
+  "input_tokens": 44,
+  "output_tokens": 483,
+  "response_time_seconds": 10.349,
+  "cost_usd": 0.007377,
+  "model": "claude-sonnet-4-5",
+  "prompt": "Explica qué es un embedding en el contexto de modelos de lenguaje. Describe para qué se utilizan y menciona un caso de uso común.",
+  "timestamp": "2026-02-03T13:04:34.929703"
+}
